@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game Tangkap Benda</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #101827;
+      color: white;
+      text-align: center;
+    }
+
+    h1 {
+      color: #38bdf8;
+      margin: 18px 0 10px;
+    }
+
+    .info {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      margin: 12px;
+      font-size: 18px;
+    }
+
+    canvas {
+      background: linear-gradient(#172554, #0f172a);
+      border: 3px solid #38bdf8;
+      border-radius: 12px;
+      width: min(92vw, 400px);
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      touch-action: none;
+    }
+
+    button {
+      background: #0ea5e9;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 22px;
+      margin: 12px 5px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .controls button {
+      width: 85px;
+      font-size: 24px;
+      touch-action: none;
+    }
+
+    p {
+      color: #cbd5e1;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🎮 Tangkap Benda!</h1>
+
+  <div class="info">
+    <span>Skor: <b id="score">0</b></span>
+    <span>Nyawa: <b id="lives">3</b> ❤️</span>
+  </div>
+
+  <canvas id="game" width="400" height="500"></canvas>
+
+  <div>
+    <button id="start">Mulai Game</button>
+    <button id="restart">Ulangi</button>
+  </div>
+
+  <div class="controls">
+    <button id="left">⬅️</button>
+    <button id="right">➡️</button>
+  </div>
+
+  <p>Gunakan tombol panah atau tombol di layar untuk bergerak.</p>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
